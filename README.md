@@ -1,5 +1,10 @@
 # 净稿 / JingGao · Preview 3
 
+**[下载完整 MIT 源码 ZIP（164 个文件）](https://github.com/qiannian077/jinggao-open/raw/refs/heads/main/Jinggao-Preview3-MIT-source.zip)**
+
+当前以源码压缩包发布。请先下载、解压，再在解压后的项目根目录按下文运行；下文文件路径均指压缩包内。此版本未公开 EXE。
+
+
 **本地文件脱敏工作台。** 识别常见敏感数据，人工逐条复核，生成一份新的脱敏副本，不修改原件。面向 Word、Excel、TXT、CSV 和低复杂度可提取文字 PDF。开源版本发布自研源码，第三方依赖由用户从官方渠道安装。
 
 ## 功能
@@ -31,7 +36,7 @@ py -3.14 -m venv .venv
 .\.venv\Scripts\python.exe app\server.py
 ```
 
-第一次安装依赖需要联网；正常处理文件时可断网。若平台/版本/哈希不匹配，请停止，不忽略错误。具体参考 [Windows 使用说明](Windows使用说明.txt)。点击界面“退出净稿”结束本机后台；只关闭浏览器窗口不等于退出。
+第一次安装依赖需要联网；正常处理文件时可断网。若平台/版本/哈希不匹配，请停止，不忽略错误。具体参考 `Windows使用说明.txt`。点击界面“退出净稿”结束本机后台；只关闭浏览器窗口不等于退出。
 
 ## 源码结构
 
@@ -46,9 +51,9 @@ py -3.14 -m venv .venv
 
 ## 测试与限制
 
-已有 16/16 PDF 像素独立对照、5 种拒绝路径、5 种示例文件、真实 localhost HTTP API、Python AST 与 JS 语法测试通过；PDF 展示图已通过与导出一致性核验。未完成真实浏览器 UI 或 Windows 双击实机测试。此源码包不包含单文件 EXE、CPython、第三方 DLL/wheel 或历史发行资产。Windows launcher 本地构建方法见 [BUILD.txt](BUILD.txt)；对外分发完整二进制需额外核实运行库授权。
+已有 16/16 PDF 像素独立对照、5 种拒绝路径、5 种示例文件、真实 localhost HTTP API、Python AST 与 JS 语法测试通过；PDF 展示图已通过与导出一致性核验。未完成真实浏览器 UI 或 Windows 双击实机测试。此源码包不包含单文件 EXE、CPython、第三方 DLL/wheel 或历史发行资产。Windows launcher 本地构建方法见 `BUILD.txt`；对外分发完整二进制需额外核实运行库授权。
 
-本工具不是法律合规或匿名化认证。文件上限 12 MiB，PDF 最多 20 页；格式、候选、隐藏内容和其他限制见 [应用说明](app/先读我.txt)。导出后务必人工逐页检查，保留或未识别内容仍可能含敏感信息。
+本工具不是法律合规或匿名化认证。文件上限 12 MiB，PDF 最多 20 页；格式、候选、隐藏内容和其他限制见 `app/先读我.txt`。导出后务必人工逐页检查，保留或未识别内容仍可能含敏感信息。
 
 ## 贡献与安全
 
@@ -56,4 +61,4 @@ py -3.14 -m venv .venv
 
 ## 许可证
 
-本项目自研源码与自有文档使用 [MIT License](LICENSE)（Copyright (c) 2026 qiannian077）。第三方材料保留其各自的许可及版权声明，详见 [NOTICE.txt](NOTICE.txt)、[DEPENDENCIES.md](DEPENDENCIES.md) 和 `third-party-licenses/`。MIT 不表示授予第三方运行库的再分发权。
+本项目自研源码与自有文档使用 [MIT License](LICENSE)（Copyright (c) 2026 qiannian077）。第三方材料保留其各自的许可及版权声明，详见 `NOTICE.txt`、`DEPENDENCIES.md` 和 `third-party-licenses/`。MIT 不表示授予第三方运行库的再分发权。
